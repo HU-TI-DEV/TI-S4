@@ -168,7 +168,7 @@ Herfstvakantie
 | ma  | **Einde sprint 5**<br> Pitch (demo) 10 min aan hele klas  (**TM**)<br>**Start sprint**   |
 | di  | Zelfwerkzaamheid |
 | wo  | Zelfstandig werken aan project (**JH**)  & aftekenen opdrachten                                |
-| do  |  **3e Peilmoment**, Aftekenen opdrachten (**NG**) |
+| do  |  **3e Peilmoment**, (Voor ophalen feedback bij BB kom langs in 1.096) |
 
 ### Onderwijsweek B5 (07-12-2026)
 | Dag | Project & Kennissessie |

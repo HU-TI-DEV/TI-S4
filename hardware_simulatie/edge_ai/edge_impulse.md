@@ -23,7 +23,7 @@ In general using Edge AI involves the following steps:
 3) Compressing the AI model and implement/upload the compressed model on the edge device.
 4) Testing the compressed model on your edge device. 
 
-PLAATJE VAN PROCESS
+![alt text](<images/overview.png>)  
 
 ## Manual
 1) Open the https://www.edgeimpulse.com/ website. 

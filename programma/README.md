@@ -196,7 +196,7 @@ Kerstvakantie
 | Dag | Project & Kennissessie |
 | --- |  --- |
 | ma  | Deepdive verbetering (**JH**) |
-| di  | Deepdive verbetering (**JH**)|
+| di  | Zelfstandig aan project werken, feedback moment. Start door omstandigheden om 13:30 (**NG**)|
 | wo  | Demo dag 12.00 uur – 15.00 uur<br>(**TM & BB & JH & NG**)  |
 | do  | **4e Peilmoment** :end: |
 
